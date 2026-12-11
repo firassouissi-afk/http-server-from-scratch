@@ -25,6 +25,8 @@ python -m pip install -r requirements.txt
 python main.py ./public
 ```
 
+The server listens on `127.0.0.1:8080` by default. Try `http://127.0.0.1:8080/` in a browser.
+
 ## How it works
 
 A socket accepts connections and dispatches each to a thread. The parser enforces header/body size limits and static paths are resolved beneath the chosen document root.
@@ -32,9 +34,12 @@ A socket accepts connections and dispatches each to a thread. The parser enforce
 ## Project structure
 
 ```text
-main.py
-public/
-tests/
+16-http-server-from-scratch/
+├── main.py
+├── public/
+│   └── index.html
+└── tests/
+    └── test_http.py
 ```
 
 ## Running the tests
